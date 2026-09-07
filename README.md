@@ -103,28 +103,11 @@
 
 ---
 
-## 📋 DevOps Skills
-
-| Category | Technologies |
-|---|---|
-| ☁️ Cloud | AWS, Azure |
-| 🚀 CI/CD | Jenkins, GitHub Actions, Git |
-| 🐳 Containers | Docker |
-| ☸️ Orchestration | Kubernetes, AWS EKS |
-| 🏗️ Infrastructure as Code | Terraform |
-| ⚙️ Automation | Ansible |
-| 📊 Monitoring | Prometheus, Grafana |
-| 🔍 Code Quality | SonarQube |
-| 🐧 Operating Systems | Linux |
-| 🔧 Version Control | Git, GitHub |
-
----
-
 ## 📫 Connect With Me
 
 <p align="left">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/ayushi-agrawal-2636b9266">
   <img src="https://skillicons.dev/icons?i=linkedin" width="50"/>
 </a>
 
