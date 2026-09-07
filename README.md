@@ -5,6 +5,12 @@
 I'm a DevOps Engineer with **1.7+ years of experience** working with cloud,
 CI/CD, containerization, infrastructure automation, and monitoring.
 
+<h2>🛠️ Tech Stack</h2>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,terraform,ansible,linux,git,github,prometheus,grafana" />
+</p>
+
 ---
 
 ## 👩‍💻 About Me
