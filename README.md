@@ -3,7 +3,7 @@
 <h3 align="center">🚀 DevOps Engineer | Cloud | CI/CD | Kubernetes</h3>
 
 <p align="center">
-  DevOps Engineer with <strong>1.7+ years of experience</strong> working with
+  DevOps Engineer with <strong>2+ years of experience</strong> working with
   cloud infrastructure, CI/CD, containerization, automation, and monitoring.
 </p>
 
